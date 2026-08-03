@@ -8,7 +8,7 @@ model = joblib.load("model.pkl")
 
 @app.route("/")
 def home():
-    return "Heart Disease Prediction API"
+    return render_template("index.html")
 
 @app.route("/predict", methods=["POST"])
 def predict():
